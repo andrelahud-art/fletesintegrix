@@ -1,0 +1,37 @@
+INSTRUCCIONES PARA SUBIR A GITHUB
+==================================
+
+1. Descarga los archivos de este repositorio a tu computadora
+
+2. Abre la terminal o Git Bash en la carpeta donde descargaste los archivos
+
+3. Ejecuta estos comandos:
+
+   git init
+   git add .
+   git commit -m "Primera versión de landing page móvil optimizada"
+   git branch -M main
+   git remote add origin https://github.com/andrelahud-art/fletesintegrix.git
+   git push -u origin main
+
+4. Si te pide credenciales, usa tu usuario de GitHub y tu Personal Access Token
+   (no tu contraseña normal)
+
+5. Para actualizar en el futuro:
+   
+   git add .
+   git commit -m "Descripción de cambios"
+   git push
+
+ACTIVAR GITHUB PAGES:
+=====================
+
+1. Ve a tu repositorio: https://github.com/andrelahud-art/fletesintegrix
+2. Click en "Settings" (Configuración)
+3. En el menú lateral, click en "Pages"
+4. En "Source" selecciona "main" branch
+5. Click "Save"
+6. Espera 2-3 minutos
+7. Tu página estará en: https://andrelahud-art.github.io/fletesintegrix/
+
+NOTA: El archivo index.html es tu landing page principal
